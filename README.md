@@ -1,5 +1,9 @@
 # 🕴️ Reddington Quote API
 
+<p align="center">
+  <a href="https://discord.gg/FhwKMgupxB"><img src="https://raw.githubusercontent.com/Nerdy-Technician/NerdyStore/main/.github/discord-button.svg" alt="Join the Discord" height="56"></a>
+</p>
+
 > *"Every story has a beginning and an end. Yours doesn't have to end here."*
 > — Raymond Reddington, S02E01
 
